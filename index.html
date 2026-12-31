@@ -14,8 +14,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .lantern{position:absolute;font-size:34px;animation:sway 3.5s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3))}
 .lantern.l{top:7%;left:8%}.lantern.r{top:9%;right:8%;animation-delay:.8s}
 @keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
-.confetti{position:absolute;width:8px;height:14px;opacity:.85;animation:fall linear infinite}
-@keyframes fall{0%{transform:translateY(-20px) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(105vh) rotate(540deg);opacity:0}}
 .year{font-size:76px;font-weight:800;letter-spacing:2px;line-height:1;background:linear-gradient(180deg,#fff7d6 30%,#f5d77e 70%,#e6b34a);-webkit-background-clip:text;background-clip:text;color:transparent;position:relative}
 .hero h1{font-size:23px;margin:14px 0 6px;font-weight:700;letter-spacing:1px;position:relative}
 .hero .sub{font-size:13px;opacity:.9;letter-spacing:3px;position:relative}
@@ -25,15 +23,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .sec{padding:46px 24px;position:relative}
 .secTitle{text-align:center;margin-bottom:8px}
 .secTitle .zh{font-size:22px;font-weight:800;color:var(--red);letter-spacing:1px;position:relative;display:inline-block}
-.secTitle .zh::before,.secTitle .zh::after{content:"❖";color:var(--gold);font-size:12px;margin:0 10px;vertical-align:middle}
+.secTitle .zh::before,.secTitle .zh::after{content:"\2746";color:var(--gold);font-size:12px;margin:0 10px;vertical-align:middle}
 .secTitle .en{font-size:10px;letter-spacing:3px;color:#c98;text-transform:uppercase;margin-top:4px}
 .secDesc{text-align:center;font-size:13px;color:#a08060;max-width:340px;margin:0 auto 26px}
 .blessing{background:linear-gradient(180deg,#fff0e6,#fff7f0)}
 .card{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 8px 24px rgba(160,20,40,.08);border:1px solid #ffe3d0}
 .blessing .letter .to{font-weight:800;color:var(--red);font-size:15px;text-align:left}
-.blessing .letter p{text-align:justify}
 .blessing p{font-size:14.5px;color:#5a3a30;text-indent:2em;margin-bottom:12px}
 .blessing .sign{text-align:right;font-size:13px;color:var(--red);font-weight:700;margin-top:6px}
+.signature-img{display:block;max-width:180px;height:auto;margin:12px 0 4px auto;filter:contrast(1.1)}
 .stamp{display:inline-block;margin-top:10px;padding:5px 12px;border:1.5px dashed var(--red);color:var(--red);font-size:11px;border-radius:6px;letter-spacing:1px;transform:rotate(-4deg)}
 .timeline{background:linear-gradient(180deg,#fff7f0,#fff0e6)}
 .tl{position:relative;padding-left:30px}
@@ -48,148 +46,103 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .item .tag{display:inline-block;font-size:10px;background:var(--soft);color:#b8860b;padding:2px 8px;border-radius:10px;margin-left:6px;vertical-align:middle}
 .item h3{font-size:15px;font-weight:700;margin:6px 0 6px;color:var(--ink);line-height:1.4}
 .item p{font-size:12.5px;color:#6a4a40}
-.item .place{font-size:11px;color:#b08070;margin-top:6px}
 .stats{background:linear-gradient(135deg,#a50d22,#7a0a1e);color:#fff;text-align:center}
 .stats .secTitle .zh{color:#fff}.stats .secTitle .zh::before,.stats .secTitle .zh::after{color:var(--gold)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
 .stat{background:rgba(255,255,255,.08);border:1px solid rgba(245,215,126,.3);border-radius:14px;padding:15px 8px}
 .stat .num{font-size:28px;font-weight:800;color:var(--gold);line-height:1}
 .stat .lb{font-size:11px;opacity:.9;margin-top:6px;letter-spacing:1px}
-.ending{padding:40px 22px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}
+.ending{padding:40px 22px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .ending .inner{max-width:360px;width:100%;margin:0 auto}
 .ending .fire{font-size:30px;margin:0 0 10px}
 .ending .big{font-size:20px;letter-spacing:2px;margin:0 0 14px;white-space:nowrap}
 .ending .rule{width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:2px auto 14px}
 .ending p{font-size:13.5px;line-height:1.9;margin-bottom:10px}
-.endingX .cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 14px}
-.endingX .cards div{font-size:11px;color:#7a3a2a;background:rgba(255,255,255,.6);border:1px solid rgba(200,16,46,.15);border-radius:10px;padding:7px 4px;white-space:nowrap}
 .foot{padding:18px 20px calc(18px + env(safe-area-inset-bottom));line-height:1.8}
 #viewer{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:20px}
 #viewer img{max-width:100%;max-height:86%;border-radius:8px}
-#musicBtn{position:fixed;right:14px;top:14px;z-index:80;width:38px;height:38px;border-radius:50%;background:rgba(200,16,46,.55);color:#f5d77e;border:1px solid rgba(245,215,126,.6);font-size:17px;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);box-shadow:0 2px 8px rgba(0,0,0,.25)}
-#musicBtn.playing{animation:spin 4s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
 #viewer .close{position:absolute;top:16px;right:20px;color:#fff;font-size:30px;line-height:1}
-.card.wide{grid-column:1/-1;background:linear-gradient(135deg,rgba(245,215,126,.14),rgba(200,16,46,.28));border:1px solid rgba(245,215,126,.42)}
-.card.wide .cd{max-width:none}
-.heroLogo{width:86px;height:86px;border-radius:50%;margin:0 auto 14px;position:relative;display:block;background:rgba(255,255,255,.92);padding:4px;box-shadow:0 0 18px rgba(255,222,130,.55);animation:logoIn .9s ease both}
-@keyframes logoIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
-.letterLogo{display:block;width:112px;height:112px;margin:0 auto 12px;border-radius:50%;background:#fff;padding:5px;box-shadow:0 2px 10px rgba(200,16,46,.12)}
-.foot .footLogo{width:62px;height:62px;border-radius:50%;background:#fff;padding:3px;margin:0 auto 8px;display:block}
-.ending .inner .fire{font-size:26px}
+.heroLogo,.letterLogo,.footLogo{display:block;border-radius:50%;background:#fff}
+.heroLogo{width:86px;height:86px;margin:0 auto 14px;position:relative;padding:4px;box-shadow:0 0 18px rgba(255,222,130,.55)}
+.letterLogo{width:112px;height:112px;margin:0 auto 12px;padding:5px;box-shadow:0 2px 10px rgba(200,16,46,.12)}
+.footLogo{width:62px;height:62px;padding:3px;margin:0 auto 8px}
 </style></head><body>
 <div class="wrap">
 <section class="hero">
 <div class="glow"></div><span class="lantern l">🏮</span><span class="lantern r">🏮</span>
-<img class="heroLogo" alt="中国抗衰老促进会创新与应用分会会徽" src="/2027IABCAPAHappyNewYear/logo.png">
+<img class="heroLogo" alt="会徽" src="logo.png">
 <div class="year">2027</div><h1>元旦快乐 · 万象更新</h1>
 <div class="sub">中国抗衰老促进会创新与应用分会</div>
-<div class="en">Innovation &amp; Application Branch · Happy New Year</div>
-<div class="scrollTip">▼ 滑动回顾我们的2026</div>
+<div class="en">HAPPY NEW YEAR</div>
+<div class="scrollTip">▼ 向下滑动 ▼</div>
 </section>
 
 <section class="sec blessing">
-<div class="secTitle reveal"><span class="zh">元旦贺词</span><div class="en">New Year Message</div></div>
-<div class="card reveal letter"><img class="letterLogo" alt="分会会徽" src="/2027IABCAPAHappyNewYear/logo.png">
-<p class="to">致与我们风雨兼程的您：</p>
-<p>时光不语，耕耘有声。2026年，恰逢分会成立十周年，我们恪守"务实、开放、融合、发展"的初心，锚定健康中国战略，踏浪前行。</p>
-<p>以创新为帆，我们深耕成果转化，布局AI健康养老、中医药抗衰、衰老干预赛道，推进场景实验室搭建、行业标准梳理、科研落地验证，打通从实验室到民生一线的转化之路。</p>
-<p>以人才为基，我们联动院校与临床机构，完善继续教育体系，打磨标准化实践课程，持续为行业输送专业、规范、有温度的抗衰老服务力量。</p>
-<p>以民生为本，我们坚守"民生如天"的情怀，依托专题传播、公益科普、征文活动，理性普及主动健康理念，引导大众从容认知衰老、科学管理健康。</p>
-<p>以融合为桥，我们搭建产融对话、国际交流平台，汇聚专家、临床、资本、产业多方力量，汲取全球前沿智慧，传递中国主动健康的声音。</p>
-<p>十年耕耘，同心致远。感恩各位专家、会员单位、合作伙伴一路相伴、鼎力支持。我们也清醒正视不足，在前行中复盘，在探索中精进。</p>
-<p>迈入2027，我们重点推进五项工作：做强创新转化平台，联动标准、临床验证与产业孵化；升级人才培养矩阵，拓展院校合作，完善培训与人才评价；打造科普品牌，下沉社区传播科学健康理念；常态化开展产融对接，赋能优质项目落地；稳步开展国际交流，讲好中国中西医结合抗衰实践故事。</p>
-<p>抗衰老事业，是一场温柔而坚定的长跑。道阻且长，行则将至；行而不辍，未来可期。站在新的起点，愿我们继续以科学为尺、以初心为光，共筑主动健康之路，让每一个生命都享有更高质量的长寿，共同书写健康中国崭新篇章！</p>
+<div class="secTitle"><div class="zh">新年贺词</div><div class="en">NEW YEAR MESSAGE</div></div>
+<div class="card letter">
+<img class="letterLogo" src="logo.png" alt="会徽">
+<div class="to">致全体同仁：</div>
+<p>岁序更替，华章日新。2026年，我们在抗衰创新的道路上笃行不怠；2027年，我们将继续以科学为炬，照亮健康长青之路。</p>
+<p>从科普惠民到前沿探索，从执委会的凝心聚力到跨界融合的破局起航，每一步都镌刻着我们对生命的敬畏与对创新的执着。</p>
+<p>愿新的一年，万象更新，创新之光照亮抗衰之路，应用之力惠及万千家庭。</p>
 <div class="sign">中国抗衰老促进会创新与应用分会</div>
-<div class="stamp">❖ 谨贺新禧 · 2027 ❖</div>
-</div></section>
-
-<section class="sec timeline">
-<div class="secTitle reveal"><span class="zh">我们的这一年</span><div class="en">Milestones · 2026</div></div>
-<div class="secDesc reveal">按时间顺序，回望分会走过的坚实足迹 🧧（点击图片可放大）</div>
-<div class="tl">
-<div class="item"><div class="dot"></div><div class="card2">
-<img class="photo" src="/2027IABCAPAHappyNewYear/photo_01.jpg" alt="青年抗衰先锋公益活动">
-<div class="body"><div class="date">01.10 <span class="tag">青年公益</span></div>
-<h3>"请党放心，强国有我"——青年抗衰先锋公益活动启动</h3>
-<p>20名高校大学生走进国家人类基因组北方研究中心，参观GMP级研发实验室与生物样本库，近距离了解基因组测序、细胞靶向药等前沿技术。</p>
-<div class="place">📍 国家人类基因组北方研究中心</div></div></div></div>
-
-<div class="item"><div class="dot"></div><div class="card2">
-<img class="photo" src="/2027IABCAPAHappyNewYear/photo_02.jpg" alt="第三届执委会第二次扩大会议">
-<div class="body"><div class="date">03.14 <span class="tag">执委会议</span></div>
-<h3>第三届执委会第二次扩大会议圆满召开</h3>
-<p>党建引领，部署2027年七大重点工作：抗衰老技术遴选、《抗衰老门诊服务指南》编制、5家三甲医院示范中心共建、10个社区营养工作室"强基工程"等。</p>
-<div class="place">📍 北京</div></div></div></div>
-
-<div class="item"><div class="dot"></div><div class="card2">
-<img class="photo" src="/2027IABCAPAHappyNewYear/photo_03.jpg" alt="心理资本工作重启预备会">
-<div class="body"><div class="date">05.11 <span class="tag">心理抗衰</span></div>
-<h3>聚焦心理资本，召开工作重启预备会</h3>
-<p>12位专家共商心理资本开发研究部门三年规划，发力"心理与衰老互作机制"，探索"AI+心理"新型干预，构建"学术—产业—服务"三位一体体系。</p>
-<div class="place">📍 北京</div></div></div></div>
-
-<div class="item"><div class="dot"></div><div class="card2">
-<img class="photo" src="/2027IABCAPAHappyNewYear/photo_04.jpg" alt="全民科普月首场科普讲座">
-<div class="body"><div class="date">09.13 <span class="tag">科普月</span></div>
-<h3>全民科普月首讲：抗衰护航，康复有方，岁月无恙</h3>
-<p>解读WellAge"科学、从容、健康地衰老"理念与ICT癌前预防标准化体系，开展肺结节早筛早防、肿瘤营养管理等专题科普。</p>
-<div class="place">📍 未来国科健康院·北京</div></div></div></div>
-
-<div class="item"><div class="dot"></div><div class="card2">
-<img class="photo" src="/2027IABCAPAHappyNewYear/photo_05.jpg" alt="具身智能+中医技术">
-<div class="body"><div class="date">11月 <span class="tag">具身智能</span></div>
-<h3>"具身智能+中医技术"的未来已来</h3>
-<p>吴隽主委一行赴珞石机器人集团调研，研讨以高精度柔性机器人赋能中医技术、破解标准化与人才痛点，并体验"至真AI按摩机器人"。</p>
-<div class="place">📍 山东 · 北京</div></div></div></div>
-</div></section>
-
-<section class="sec stats">
-<div class="secTitle reveal"><span class="zh">数字看这十年</span><div class="en">By The Numbers · 十周年</div></div>
-<div class="grid">
-<div class="stat reveal"><div class="num">9+</div><div class="lb">重点活动 / 调研</div></div>
-<div class="stat reveal"><div class="num">3项</div><div class="lb">周年文化成果</div></div>
-<div class="stat reveal"><div class="num">8场</div><div class="lb">公益科普活动</div></div>
-<div class="stat reveal"><div class="num">10年</div><div class="lb">十周年 · 新程</div></div>
+<img class="signature-img" src="signature.png" alt="领导签名">
+<div class="stamp">2027 恭贺新禧</div>
 </div>
 </section>
 
-<section class="sec">
-  <div class="secTitle reveal"><span class="zh">十周年 · 文化成果</span><div class="en">10th Anniversary Highlights</div></div>
-  <div class="secDesc reveal">十周年不止是一场纪念，更是一份可触可感的答卷</div>
-  <div class="grid">
-    <div class="card reveal"><div style="font-size:26px">🎵</div><div style="font-weight:700;margin:6px 0">分会会歌</div><div style="font-size:12.5px;color:#6a4a40">分会会歌正式发布，以旋律唱响十年心声，凝聚"创新与应用"的同路之人。</div></div>
-    <div class="card reveal"><div style="font-size:26px">✍️</div><div style="font-weight:700;margin:6px 0">十周年主题征文</div><div style="font-size:12.5px;color:#6a4a40">以笔为媒，记录与分会共同成长的十年故事与思考——这便是正文里的十年。</div></div>
-    <div class="card reveal wide"><div style="font-size:26px">🎗</div><div style="font-weight:700;margin:6px 0">8场公益科普 · 贯穿全年</div><div style="font-size:12.5px;color:#6a4a40">从年初到岁末，8场公益科普贯穿全年。</div></div>
-  </div>
+<section class="sec timeline">
+<div class="secTitle"><div class="zh">年度足迹</div><div class="en">OUR JOURNEY 2026</div></div>
+<div class="secDesc">八场核心活动，记录我们的坚守与突破</div>
+<div class="tl">
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_01.jpg" alt="青年抗衰先锋公益活动"><div class="body"><div class="date">01.10<span class="tag">公益先行</span></div><h3>青年抗衰先锋公益活动</h3><p>汇聚青年力量，开启年度抗衰科普与公益第一站。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_02.jpg" alt="司南生命科技签约"><div class="body"><div class="date">01.23<span class="tag">产业合作</span></div><h3>司南生命科技签约</h3><p>携手司南，深化生命科技领域的创新应用合作。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_03.jpg" alt="第三届执委会第二次扩大会议"><div class="body"><div class="date">03.14<span class="tag">组织建设</span></div><h3>第三届执委会第二次扩大会议</h3><p>凝心聚力，擘画分会年度发展与创新蓝图。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_04.jpg" alt="聚焦心理资本预备会"><div class="body"><div class="date">05.11<span class="tag">心理抗衰</span></div><h3>聚焦心理资本预备会</h3><p>关注心理资本，探索身心协同抗衰新维度。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_05.jpg" alt="跨界合作交流"><div class="body"><div class="date">08.13<span class="tag">跨界融合</span></div><h3>跨界合作交流</h3><p>多维联动，推动抗衰技术与多领域深度融合。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_06.jpg" alt="全民科普月首讲"><div class="body"><div class="date">09.13<span class="tag">科普惠民</span></div><h3>全民科普月首讲</h3><p>走进社区，开启全民抗衰科普月，让科学触手可及。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_07.jpg" alt="持续深耕科普讲座"><div class="body"><div class="date">10.15<span class="tag">持续深耕</span></div><h3>持续深耕科普讲座</h3><p>持续推动抗衰科普下沉，提升公众健康素养。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_08.jpg" alt="具身智能+中医技术"><div class="body"><div class="date">11月<span class="tag">前沿探索</span></div><h3>具身智能 + 中医技术</h3><p>跨界融合具身智能与中医技术，开启抗衰新范式。</p></div></div></div>
+</div>
+</section>
+
+<section class="sec stats">
+<div class="secTitle"><div class="zh">年度印记</div><div class="en">BY THE NUMBERS</div></div>
+<div class="grid">
+<div class="stat"><div class="num">8</div><div class="lb">场核心活动</div></div>
+<div class="stat"><div class="num">365</div><div class="lb">天创新坚守</div></div>
+<div class="stat"><div class="num">100%</div><div class="lb">初心不改</div></div>
+<div class="stat"><div class="num">∞</div><div class="lb">未来可能</div></div>
+</div>
 </section>
 
 <section class="sec ending">
-<div class="inner reveal">
+<div class="inner">
 <div class="fire">🧨</div>
-<div class="big">踏歌而行 · 共启新程</div>
+<div class="big">2027 · 万象更新</div>
 <div class="rule"></div>
-<p>此间情谊深如潭水，耕耘重如松柏。新的一年，愿我们继续以"上医治未病"为灯、以创新为桨，共筑长青之业，共守生命之树，让抗衰关怀走进千家万户。</p>
-<p style="margin-bottom:0">祝大家新年快乐，身体健康，阖家幸福，岁月无恙！</p>
+<p style="text-align:center;color:#7a3a2a;">愿新的一年<br>创新之光照亮抗衰之路<br>应用之力惠及万千家庭</p>
 </div>
 </section>
-<div class="foot"><img class="footLogo" alt="分会会徽" src="/2027IABCAPAHappyNewYear/logo.png">
-<div style="font-size:12px;color:#a08060">中国抗衰老促进会创新与应用分会</div>
-<div style="font-size:11px;color:#c0a090">© 2027 Innovation &amp; Application Branch</div>
+
+<div class="foot">
+<img class="footLogo" src="logo.png" alt="会徽">
+<div style="text-align:center;font-size:12px;color:#a08060;">中国抗衰老促进会创新与应用分会</div>
+<div style="text-align:center;font-size:11px;color:#b08070;margin-top:4px;">© 2027 IABCA PA · 恭贺新禧</div>
 </div>
 </div>
 
-<div id="viewer"><span class="close">×</span><img src="" alt="预览"></div>
+<div id="viewer"><span class="close">×</span><img id="vImg" src="" alt=""></div>
+
 <script>
-// 滚动淡入
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('show')})},{threshold:.15});
-document.querySelectorAll('.item,.reveal').forEach(function(el){io.observe(el)});
-// 图片点击放大
-var viewer=document.getElementById('viewer'),vimg=viewer.querySelector('img');
-document.querySelectorAll('.item .photo').forEach(function(img){
-  img.style.cursor='zoom-in';
-  img.addEventListener('click',function(){vimg.src=img.src;viewer.style.display='flex'});
+document.querySelectorAll('.photo').forEach(img=>{
+  img.onclick=()=>{
+    document.getElementById('vImg').src=img.src;
+    document.getElementById('viewer').style.display='flex';
+  }
 });
-viewer.addEventListener('click',function(){viewer.style.display='none'});
+document.getElementById('viewer').onclick=function(){this.style.display='none'};
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});
+document.querySelectorAll('.item').forEach(el=>obs.observe(el));
 </script>
 </body></html>
