@@ -23,13 +23,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .sec{padding:46px 24px;position:relative}
 .secTitle{text-align:center;margin-bottom:8px}
 .secTitle .zh{font-size:22px;font-weight:800;color:var(--red);letter-spacing:1px;position:relative;display:inline-block}
-.secTitle .zh::before,.secTitle .zh::after{content:"\2746";color:var(--gold);font-size:12px;margin:0 10px;vertical-align:middle}
+.secTitle .zh::before,.secTitle .zh::after{content:"❖";color:var(--gold);font-size:12px;margin:0 10px;vertical-align:middle}
 .secTitle .en{font-size:10px;letter-spacing:3px;color:#c98;text-transform:uppercase;margin-top:4px}
 .secDesc{text-align:center;font-size:13px;color:#a08060;max-width:340px;margin:0 auto 26px}
 .blessing{background:linear-gradient(180deg,#fff0e6,#fff7f0)}
 .card{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 8px 24px rgba(160,20,40,.08);border:1px solid #ffe3d0}
-.blessing .letter .to{font-weight:800;color:var(--red);font-size:15px;text-align:left}
-.blessing p{font-size:14.5px;color:#5a3a30;text-indent:2em;margin-bottom:12px}
+.blessing .letter .to{font-weight:800;color:var(--red);font-size:15px;text-align:left;margin-bottom:10px}
+.blessing .letter p{text-align:justify}
+.blessing p{font-size:14.5px;color:#5a3a30;text-indent:2em;margin-bottom:12px;line-height:1.8}
 .blessing .sign{text-align:right;font-size:13px;color:var(--red);font-weight:700;margin-top:6px}
 .signature-img{display:block;max-width:180px;height:auto;margin:12px 0 4px auto;filter:contrast(1.1)}
 .stamp{display:inline-block;margin-top:10px;padding:5px 12px;border:1.5px dashed var(--red);color:var(--red);font-size:11px;border-radius:6px;letter-spacing:1px;transform:rotate(-4deg)}
@@ -80,35 +81,34 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 <section class="sec blessing">
 <div class="secTitle"><div class="zh">新年贺词</div><div class="en">NEW YEAR MESSAGE</div></div>
 <div class="card letter">
-<img class="letterLogo" src="logo.png" alt="分会会徽">
-<div class="to">致全体同仁：</div>
-<p>时光不语，耕耘有声。2026年，恰逢分会成立十周年，我们恪守“务实、开放、融合、发展”的初心，锚定健康中国战略，踏浪前行。</p>
+<img class="letterLogo" src="logo.png" alt="会徽">
+<div class="to">致与我们风雨兼程的您:</div>
+<p>时光不语，耕耘有声。2026年，恰逢分会成立十周年，我们恪守"务实、开放、融合、发展"的初心，锚定健康中国战略，踏浪前行。</p>
 <p>以创新为帆，我们深耕成果转化，布局AI健康养老、中医药抗衰、衰老干预赛道，推进场景实验室搭建、行业标准梳理、科研落地验证，打通从实验室到民生一线的转化之路。</p>
 <p>以人才为基，我们联动院校与临床机构，完善继续教育体系，打磨标准化实践课程，持续为行业输送专业、规范、有温度的抗衰老服务力量。</p>
-<p>以民生为本，我们坚守“民生如天”的情怀，依托专题传播、公益科普、征文活动，理性普及主动健康理念，引导大众从容认知衰老、科学管理健康。</p>
+<p>以民生为本，我们坚守"民生如天"的情怀，依托专题传播、公益科普、征文活动，理性普及主动健康理念，引导大众从容认知衰老、科学管理健康。</p>
 <p>以融合为桥，我们搭建产融对话、国际交流平台，汇聚专家、临床、资本、产业多方力量，汲取全球前沿智慧，传递中国主动健康的声音。</p>
 <p>十年耕耘，同心致远。感恩各位专家、会员单位、合作伙伴一路相伴、鼎力支持。我们也清醒正视不足，在前行中复盘，在探索中精进。</p>
 <p>迈入2027，我们重点推进五项工作：做强创新转化平台，联动标准、临床验证与产业孵化；升级人才培养矩阵，拓展院校合作，完善培训与人才评价；打造科普品牌，下沉社区传播科学健康理念；常态化开展产融对接，赋能优质项目落地；稳步开展国际交流，讲好中国中西医结合抗衰实践故事。</p>
 <p>抗衰老事业，是一场温柔而坚定的长跑。道阻且长，行则将至；行而不辍，未来可期。站在新的起点，愿我们继续以科学为尺、以初心为光，共筑主动健康之路，让每一个生命都享有更高质量的长寿，共同书写健康中国崭新篇章！</p>
 <div class="sign">中国抗衰老促进会创新与应用分会</div>
-<img class="signature-img" src="signature.png" alt="领导签名">
+<img class="signature-img" src="signature.png" alt="领导签名" onerror="this.style.display='none'">
 <div class="stamp">2027 恭贺新禧</div>
-</div></div>
+</div>
 </section>
 
 <section class="sec timeline">
 <div class="secTitle"><div class="zh">年度足迹</div><div class="en">OUR JOURNEY 2026</div></div>
 <div class="secDesc">八场核心活动，记录我们的坚守与突破</div>
 <div class="tl">
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_01.jpg" alt="青年抗衰先锋公益活动启动"><div class="body"><div class="date">01.10<span class="tag">公益先行</span></div><h3>青年抗衰先锋公益活动启动</h3><p>汇聚青年力量，正式启动年度抗衰科普与公益行动。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_02.jpg" alt="“人工智能+抗衰老”在行动"><div class="body"><div class="date"><span class="tag">AI行动</span></div><h3>“人工智能+抗衰老”在行动</h3><p>推动人工智能与抗衰老深度融合，落地创新应用实践。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_03.jpg" alt="走进数坤科技"><div class="body"><div class="date"><span class="tag">产业调研</span></div><h3>走进数坤科技</h3><p>实地调研数坤科技，探索智能医疗与抗衰技术协同。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_04.jpg" alt="第三届委员会第二次扩大会议"><div class="body"><div class="date"><span class="tag">组织建设</span></div><h3>第三届委员会第二次扩大会议</h3><p>凝心聚力，擘画分会年度发展与创新蓝图。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_05.jpg" alt="聚焦心理资本·工作重启预备会"><div class="body"><div class="date">05.11<span class="tag">心理抗衰</span></div><h3>聚焦心理资本·工作重启预备会</h3><p>关注心理资本，探索身心协同抗衰新维度。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_06.jpg" alt="以算法续岐黄薪火"><div class="body"><div class="date"><span class="tag">数字岐黄</span></div><h3>以算法续岐黄薪火</h3><p>以算法赋能中医传承，让千年岐黄焕发新生。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_01.jpg" alt="青年抗衰先锋公益活动启动"><div class="body"><div class="date">01.10<span class="tag">公益先行</span></div><h3>青年抗衰先锋公益活动启动</h3><p>汇聚青年力量，开启年度抗衰科普与公益第一站。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_02.jpg" alt="人工智能+抗衰老在行动"><div class="body"><div class="date">01.23<span class="tag">AI行动</span></div><h3>"人工智能+抗衰老"在行动</h3><p>多维联动，推动AI技术与抗衰领域深度融合。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_03.jpg" alt="走进数坤科技"><div class="body"><div class="date">03.14<span class="tag">产业调研</span></div><h3>走进数坤科技</h3><p>深入前沿企业，探索数字医学与抗衰创新实践。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_04.jpg" alt="第三届委员会第二次扩大会议"><div class="body"><div class="date">05.11<span class="tag">组织建设</span></div><h3>第三届委员会第二次扩大会议</h3><p>凝心聚力，擘画分会年度发展与创新蓝图。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_05.jpg" alt="聚焦心理资本·工作重启预备会"><div class="body"><div class="date">05.20<span class="tag">心理抗衰</span></div><h3>聚焦心理资本·工作重启预备会</h3><p>关注心理资本，探索身心协同抗衰新维度。</p></div></div></div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_06.jpg" alt="以算法续岐黄薪火"><div class="body"><div class="date">08.13<span class="tag">数字岐黄</span></div><h3>以算法续岐黄薪火</h3><p>用算法传承中医智慧，开启数字岐黄新篇章。</p></div></div></div>
 <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_07.jpg" alt="全民科普月首讲"><div class="body"><div class="date">09.13<span class="tag">科普惠民</span></div><h3>全民科普月首讲</h3><p>走进社区，开启全民抗衰科普月，让科学触手可及。</p></div></div></div>
-<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_08.jpg" alt="具身智能 + 中医技术"><div class="body"><div class="date">11月<span class="tag">前沿探索</span></div><h3>具身智能 + 中医技术</h3><p>跨界融合具身智能与中医技术，开启抗衰新范式。</p></div></div></div>
-</div>
+<div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_08.jpg" alt="具身智能+中医技术"><div class="body"><div class="date">11月<span class="tag">前沿探索</span></div><h3>具身智能 + 中医技术</h3><p>跨界融合具身智能与中医技术，开启抗衰新范式。</p></div></div></div>
 </div>
 </section>
 
