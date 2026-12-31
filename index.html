@@ -2,48 +2,48 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>2027 万象更新 · 中国抗衰老促进会创新与应用分会</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 元旦贺词 | 中国抗衰老促进会创新与应用分会</title>
 <style>
+  :root{--red:#9b1c1c;--gold:#d4af37;--bg:#fdf6f0;}
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{background:#fdf6ec;color:#3a2a1a;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;}
-  .wrap{max-width:680px;margin:0 auto;padding:20px 16px 40px;}
-  .hero{text-align:center;padding:40px 20px 30px;}
-  .hero h1{font-size:28px;color:#c0392b;font-weight:bold;letter-spacing:4px;}
-  .hero p{font-size:14px;color:#a08060;margin-top:8px;}
-  .greet{background:#fff;padding:24px 20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.05);margin-bottom:30px;}
-  .greet-text p{margin-bottom:12px;text-indent:2em;font-size:15px;}
-  .greet-text p:first-child{text-indent:0;font-weight:bold;}
-  .sign-box{text-align:right;margin-top:20px;}
-  .sign-img{height:60px;display:block;margin:0 0 6px auto;}
-  .sign-name{font-size:14px;color:#3a2a1a;}
-  .secTitle{text-align:center;margin:30px 0 20px;}
-  .secTitle .zh{font-size:22px;color:#c0392b;font-weight:bold;letter-spacing:2px;}
-  .secTitle .en{font-size:12px;color:#a08060;margin-top:4px;}
-  .timeline{position:relative;padding-left:30px;}
-  .timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:#e8d0a0;}
-  .item{position:relative;margin-bottom:24px;opacity:0;transform:translateY(20px);transition:.6s;}
+  body{background:var(--bg);color:#333;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;}
+  .wrap{max-width:800px;margin:0 auto;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.1);min-height:100vh;}
+  .hero{background:linear-gradient(135deg,var(--red),#c0392b);color:#fff;text-align:center;padding:60px 20px;}
+  .hero h1{font-size:36px;letter-spacing:4px;margin-bottom:10px;}
+  .hero p{font-size:16px;opacity:.9;}
+  .greet{padding:40px;background:#fffaf0;}
+  .greet-text p{margin-bottom:16px;text-indent:2em;text-align:justify;}
+  .sign-box{text-align:right;margin-top:30px;}
+  .sign-img{max-width:180px;height:auto;margin-bottom:5px;display:block;margin-left:auto;}
+  .sign-name{font-weight:bold;color:var(--red);font-size:15px;}
+  .secTitle{text-align:center;padding:40px 20px 20px;background:#faf6f0;}
+  .secTitle .zh{font-size:24px;color:var(--red);font-weight:bold;letter-spacing:2px;}
+  .secTitle .en{font-size:12px;color:#a08060;margin-top:5px;letter-spacing:3px;}
+  .timeline{position:relative;padding:20px 40px 40px;background:#faf6f0;}
+  .timeline::before{content:'';position:absolute;left:60px;top:20px;bottom:40px;width:2px;background:var(--gold);}
+  .item{position:relative;margin-bottom:30px;opacity:0;transform:translateY(20px);transition:.6s;}
   .item.show{opacity:1;transform:none;}
-  .dot{position:absolute;left:-26px;top:10px;width:14px;height:14px;border-radius:50%;background:#c0392b;border:3px solid#fff;box-shadow:0 0 0 2px #e8d0a0;}
-  .card2{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.05);}
-  .photo{width:100%;height:160px;object-fit:cover;display:block;cursor:pointer;}
-  .body{padding:14px 16px;}
-  .date{font-size:13px;color:#c0392b;font-weight:bold;}
-  .tag{display:inline-block;background:#fdf6ec;color:#a08060;font-size:11px;padding:2px 8px;border-radius:10px;margin-left:6px;}
-  h3{font-size:16px;margin:8px 0 6px;}
-  .card2 p{font-size:13px;color:#7a6a5a;}
-  .stats{margin-top:30px;}
-  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
-  .stat{background:#fff;padding:16px 8px;text-align:center;border-radius:10px;}
-  .stat .num{font-size:24px;color:#c0392b;font-weight:bold;}
-  .stat .lb{font-size:11px;color:#a08060;margin-top:4px;}
-  .ending{text-align:center;padding:40px 20px;margin-top:30px;}
+  .dot{position:absolute;left:18px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--red);border:2px solid var(--gold);z-index:2;}
+  .card2{margin-left:30px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.05);}
+  .photo{width:100%;height:180px;object-fit:cover;display:block;cursor:pointer;}
+  .body{padding:15px 20px;}
+  .date{font-size:14px;color:var(--red);font-weight:bold;margin-bottom:5px;}
+  .tag{display:inline-block;background:#fce5d0;color:#b06020;font-size:12px;padding:2px 8px;border-radius:4px;margin-left:8px;font-weight:normal;}
+  .card2 h3{font-size:18px;margin-bottom:8px;color:#222;}
+  .card2 p{font-size:14px;color:#666;}
+  .stats{background:#fff;padding:20px;}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:20px;}
+  .stat{text-align:center;padding:15px;background:#faf6f0;border-radius:8px;}
+  .stat .num{font-size:32px;color:var(--red);font-weight:bold;}
+  .stat .lb{font-size:12px;color:#888;margin-top:5px;}
+  .ending{text-align:center;padding:40px 20px;background:linear-gradient(180deg,#fff,#fce5d0);}
   .ending .fire{font-size:40px;}
-  .ending .big{font-size:24px;color:#c0392b;font-weight:bold;margin:10px 0;}
-  .ending .rule{width:60px;height:2px;background:#e8d0a0;margin:15px auto;}
-  .foot{text-align:center;padding:20px;color:#a08060;font-size:12px;}
+  .ending .big{font-size:24px;color:var(--red);font-weight:bold;margin:10px 0;}
+  .ending .rule{width:60px;height:2px;background:var(--gold);margin:15px auto;}
+  .foot{text-align:center;padding:20px;color:#a08060;font-size:12px;background:#faf6f0;}
   .footLogo{width:50px;margin-bottom:10px;}
-  #viewer{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);z-index:999;align-items:center;justify-content:center;}
+  #viewer{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);z-index:999;align-items:center;justify-content:center;flex-direction:column;}
   #viewer img{max-width:90%;max-height:80%;border-radius:8px;}
   #viewer .close{position:absolute;top:20px;right:30px;color:#fff;font-size:30px;cursor:pointer;}
 </style>
@@ -68,7 +68,7 @@
       <p>抗衰老事业，是一场温柔而坚定的长跑。道阻且长，行则将至；行而不辍，未来可期。站在新的起点，愿我们继续以科学为尺、以初心为光，共筑主动健康之路，让每一个生命都享有更高质量的长寿，共同书写健康中国崭新篇章！</p>
     </div>
     <div class="sign-box">
-      <img class="sign-img" src="signature.png" alt="签名" onerror="this.style.display='none'">
+      <img class="sign-img" src="signature.png" alt="领导签名" onerror="this.style.display='none'">
       <div class="sign-name">中国抗衰老促进会创新与应用分会</div>
     </div>
   </div>
@@ -76,9 +76,9 @@
   <div class="secTitle"><div class="zh">年度大事记</div><div class="en">2026 HIGHLIGHTS</div></div>
   <div class="timeline">
     <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_01.jpg" alt="青年抗衰先锋公益活动启动"><div class="body"><div class="date">01.10<span class="tag">公益先行</span></div><h3>青年抗衰先锋公益活动启动</h3><p>青年力量引领，开启抗衰公益新篇。</p></div></div></div>
-    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_02.jpg" alt="人工智能+抗衰老在行动"><div class="body"><div class="date">AI行动<span class="tag">智能抗衰</span></div><h3>"人工智能+抗衰老"在行动</h3><p>探索AI赋能，驱动抗衰技术革新。</p></div></div></div>
-    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_03.jpg" alt="走进数坤科技"><div class="body"><div class="date">实地调研<span class="tag">产业融合</span></div><h3>走进数坤科技</h3><p>实地调研数坤科技，探索智能医疗与抗衰技术协同。</p></div></div></div>
-    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_04.jpg" alt="第三届委员会第二次扩大会议"><div class="body"><div class="date">组织建设<span class="tag">凝心聚力</span></div><h3>第三届委员会第二次扩大会议</h3><p>凝心聚力，擘画分会年度发展与创新蓝图。</p></div></div></div>
+    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_02.jpg" alt="人工智能+抗衰老在行动"><div class="body"><div class="date">03.15<span class="tag">智能抗衰</span></div><h3>"人工智能+抗衰老"在行动</h3><p>探索AI赋能，驱动抗衰技术协同。</p></div></div></div>
+    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_03.jpg" alt="走进数坤科技"><div class="body"><div class="date">04.20<span class="tag">产业调研</span></div><h3>走进数坤科技</h3><p>实地调研数坤科技，探索智能医疗与抗衰技术协同。</p></div></div></div>
+    <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_04.jpg" alt="第三届委员会第二次扩大会议"><div class="body"><div class="date">05.11<span class="tag">组织建设</span></div><h3>第三届委员会第二次扩大会议</h3><p>凝心聚力，擘画分会年度发展与创新蓝图。</p></div></div></div>
     <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_05.jpg" alt="聚焦心理资本·工作重启预备会"><div class="body"><div class="date">05.20<span class="tag">心理抗衰</span></div><h3>聚焦心理资本·工作重启预备会</h3><p>关注心理资本，探索身心协同抗衰新维度。</p></div></div></div>
     <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_06.jpg" alt="以算法续岐黄薪火"><div class="body"><div class="date">08.13<span class="tag">数字岐黄</span></div><h3>以算法续岐黄薪火</h3><p>用算法传承中医智慧，开启数字岐黄新篇章。</p></div></div></div>
     <div class="item"><div class="dot"></div><div class="card2"><img class="photo" src="photo_07.jpg" alt="全民科普月首讲"><div class="body"><div class="date">09.13<span class="tag">科普惠民</span></div><h3>全民科普月首讲</h3><p>走进社区，开启全民抗衰科普月，让科学触手可及。</p></div></div></div>
